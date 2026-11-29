@@ -1,4 +1,4 @@
-# Solved problems: 443
+# Solved problems: 444
 
 | №    | Problem                                                                                                    | Best runtime     | Best memory        |
 |------|------------------------------------------------------------------------------------------------------------|------------------|--------------------|
@@ -208,6 +208,7 @@
 | 2058 | [Find the Minimum and Maximum Number of Nodes Between Critical Points](src/main/kotlin/problems/p2058)     | 6ms (100.00%)    | 70.72MB (66.67%)   |
 | 2069 | [Walking Robot Simulation II](src/main/kotlin/problems/p2069)                                              | 118ms (100.00%)  | 78.62MB (100.00%)  |
 | 2075 | [Decode the Slanted Ciphertext](src/main/kotlin/problems/p2075)                                            | 8ms (100.00%)    | 59.72MB (11.11%)   |
+| 2076 | [Process Restricted Friend Requests](src/main/kotlin/problems/p2076)                                       | 29ms (100.00%)   | 94.55MB (16.67%)   |
 | 2078 | [Two Furthest Houses With Different Colors](src/main/kotlin/problems/p2078)                                | 0ms (100.00%)    | 41.34MB (81.25%)   |
 | 2089 | [Find Target Indices After Sorting Array](src/main/kotlin/problems/p2089)                                  | 0ms (100.00%)    | 49.00MB (25.00%)   |
 | 2091 | [Removing Minimum and Maximum From Array](src/main/kotlin/problems/p2091)                                  | 2ms (100.00%)    | 63.35MB (83.33%)   |

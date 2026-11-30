@@ -1,4 +1,4 @@
-# Solved problems: 444
+# Solved problems: 445
 
 | №    | Problem                                                                                                    | Best runtime     | Best memory        |
 |------|------------------------------------------------------------------------------------------------------------|------------------|--------------------|
@@ -128,6 +128,7 @@
 | 1351 | [Count Negative Numbers in a Sorted Matrix](src/main/kotlin/problems/p1351)                                | 0ms (100.00%)    | 48.00MB (96.00%)   |
 | 1352 | [Product of the Last K Numbers](src/main/kotlin/problems/p1352)                                            | 38ms (100.00%)   | 108.85MB (20.00%)  |
 | 1356 | [Sort Integers by The Number of 1 Bits](src/main/kotlin/problems/p1356)                                    | 3ms (100.00%)    | 45.36MB (100.00%)  |
+| 1357 | [Apply Discount Every n Orders](src/main/kotlin/problems/p1357)                                            | 168ms (100.00%)  | 108.44MB (83.33%)  |
 | 1358 | [Number of Substrings Containing All Three Characters](src/main/kotlin/problems/p1358)                     | 9ms (100.00%)    | 44.86MB (72.22%)   |
 | 1382 | [Balance a Binary Search Tree](src/main/kotlin/problems/p1382)                                             | 2ms (100.00%)    | 49.69MB (84.62%)   |
 | 1385 | [Find the Distance Value Between Two Arrays](src/main/kotlin/problems/p1385)                               | 3ms (100.00%)    | 49.46MB (11.11%)   |

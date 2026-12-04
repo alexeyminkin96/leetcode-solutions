@@ -1,4 +1,4 @@
-# Solved problems: 449
+# Solved problems: 450
 
 | №    | Problem                                                                                                    | Best runtime     | Best memory        |
 |------|------------------------------------------------------------------------------------------------------------|------------------|--------------------|
@@ -452,3 +452,4 @@
 | 4083 | [Minimum Deletions to Make Array Sharp](src/main/kotlin/problems/p4083)                                    | 2ms (100.00%)    | 48.12MB (75.86%)   |
 | 4084 | [Last Visited Cell in a Directional Grid](src/main/kotlin/problems/p4084)                                  | 6ms (100.00%)    | 246.36MB (50.00%)  |
 | 4085 | [Find Root of a Colored Tree](src/main/kotlin/problems/p4085)                                              | 10ms (100.00%)   | 248.61MB (100.00%) |
+| 4125 | [Find the Mirror Exception](src/main/kotlin/problems/p4125)                                                | 2ms (100.00%)    | 50.29MB (97.30%)   |

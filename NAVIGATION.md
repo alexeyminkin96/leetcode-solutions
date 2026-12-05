@@ -1,4 +1,4 @@
-# Solved problems: 450
+# Solved problems: 451
 
 | №    | Problem                                                                                                    | Best runtime     | Best memory        |
 |------|------------------------------------------------------------------------------------------------------------|------------------|--------------------|
@@ -354,6 +354,7 @@
 | 3551 | [Minimum Swaps to Sort by Digit Sum](src/main/kotlin/problems/p3551)                                       | 106ms (100.00%)  | 188.48MB (-%)      |
 | 3558 | [Number of Ways to Assign Edge Weights I](src/main/kotlin/problems/p3558)                                  | 103ms (79.18%)   | 133.96MB (55.20%)  |
 | 3559 | [Number of Ways to Assign Edge Weights II](src/main/kotlin/problems/p3559)                                 | 75ms (100.00%)   | 118.42MB (98.48%)  |
+| 3561 | [Resulting String After Adjacent Removals](src/main/kotlin/problems/p3561)                                 | 29ms (100.00%)   | 54.32MB (33.33%)   |
 | 3562 | [Maximum Profit from Trading Stocks with Discounts](src/main/kotlin/problems/p3562)                        | 118ms (100.00%)  | 50.86MB (100.00%)  |
 | 3567 | [Minimum Absolute Difference in Sliding Submatrix](src/main/kotlin/problems/p3567)                         | 11ms (100.00%)   | 49.25MB (100.00%)  |
 | 3568 | [Minimum Moves to Clean the Classroom](src/main/kotlin/problems/p3568)                                     | 51ms (100.00%)   | 57.72MB (97.78%)   |

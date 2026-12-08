@@ -1,4 +1,4 @@
-# Solved problems: 453
+# Solved problems: 454
 
 | №    | Problem                                                                                                    | Best runtime     | Best memory        |
 |------|------------------------------------------------------------------------------------------------------------|------------------|--------------------|
@@ -233,6 +233,7 @@
 | 2211 | [Count Collisions on a Road](src/main/kotlin/problems/p2211)                                               | 13ms (100.00%)   | 46.60MB (100.00%)  |
 | 2213 | [Longest Substring of One Repeating Character](src/main/kotlin/problems/p2213)                             | 76ms (100.00%)   | 65.99MB (100.00%)  |
 | 2243 | [Calculate Digit Sum of a String](src/main/kotlin/problems/p2243)                                          | 1ms (100.00%)    | 45.90MB (6.25%)    |
+| 2256 | [Minimum Average Difference](src/main/kotlin/problems/p2256)                                               | 4ms (100.00%)    | 100.61MB (100.00%) |
 | 2265 | [Count Nodes Equal to Average of Subtree](src/main/kotlin/problems/p2265)                                  | 109ms (100.00%)  | 42.40MB (100.00%)  |
 | 2267 | [Check if There Is a Valid Parentheses String Path](src/main/kotlin/problems/p2267)                        | 16ms (100.00%)   | 47.87MB (100.00%)  |
 | 2333 | [Minimum Sum of Squared Difference](src/main/kotlin/problems/p2333)                                        | 6ms (100.00%)    | 61.74MB (87.50%)   |

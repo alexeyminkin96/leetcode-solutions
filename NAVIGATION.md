@@ -1,4 +1,4 @@
-# Solved problems: 454
+# Solved problems: 455
 
 | №    | Problem                                                                                                    | Best runtime     | Best memory        |
 |------|------------------------------------------------------------------------------------------------------------|------------------|--------------------|
@@ -236,6 +236,7 @@
 | 2256 | [Minimum Average Difference](src/main/kotlin/problems/p2256)                                               | 4ms (100.00%)    | 100.61MB (100.00%) |
 | 2265 | [Count Nodes Equal to Average of Subtree](src/main/kotlin/problems/p2265)                                  | 109ms (100.00%)  | 42.40MB (100.00%)  |
 | 2267 | [Check if There Is a Valid Parentheses String Path](src/main/kotlin/problems/p2267)                        | 16ms (100.00%)   | 47.87MB (100.00%)  |
+| 2301 | [Match Substring After Replacement](src/main/kotlin/problems/p2301)                                        | 22ms (100.00%)   | 52.04MB (100.00%)  |
 | 2333 | [Minimum Sum of Squared Difference](src/main/kotlin/problems/p2333)                                        | 6ms (100.00%)    | 61.74MB (87.50%)   |
 | 2402 | [Meeting Rooms III](src/main/kotlin/problems/p2402)                                                        | 122ms (100.00%)  | 119.14MB (80.00%)  |
 | 2409 | [Count Days Spent Together](src/main/kotlin/problems/p2409)                                                | 0ms (100.00%)    | 42.90MB (44.44%)   |

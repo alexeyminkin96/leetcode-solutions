@@ -1,4 +1,4 @@
-# Solved problems: 456
+# Solved problems: 457
 
 | №    | Problem                                                                                                    | Best runtime     | Best memory        |
 |------|------------------------------------------------------------------------------------------------------------|------------------|--------------------|
@@ -450,6 +450,7 @@
 | 3947 | [Maximum Number of Items From Sale II](src/main/kotlin/problems/p3947)                                     | 44ms (100.00%)   | 294.75MB (-%)      |
 | 3963 | [Create Grid With Exactly One Path](src/main/kotlin/problems/p3963)                                        | 2ms (100.00%)    | 49.00MB (22.22%)   |
 | 3970 | [Shortest Path With At Most K Consecutive Identical Characters](src/main/kotlin/problems/p3970)            | 33ms (100.00%)   | 260.33MB (-%)      |
+| 3983 | [Subsequence After One Replacement](src/main/kotlin/problems/p3983)                                        | 11ms (100.00%)   | 52.38MB (100.00%)  |
 | 4020 | [Elevator Requests I](src/main/kotlin/problems/p4020)                                                      | 1ms (100.00%)    | 43.08MB (100.00%)  |
 | 4021 | [Minimum Operations to Make a Rotated Palindrome I](src/main/kotlin/problems/p4021)                        | 48ms (100.00%)   | 45.12MB (100.00%)  |
 | 4022 | [K-th Digit in Infinite String](src/main/kotlin/problems/p4022)                                            | 1ms (100.00%)    | 40.46MB (100.00%)  |

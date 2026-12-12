@@ -409,6 +409,7 @@
 | 3723 | [Maximize Sum of Squares of Digits](src/main/kotlin/problems/p3723)                                        | 22ms (33.33%)    | 102.29MB (0.00%)   |
 | 3727 | [Maximum Alternating Sum of Squares](src/main/kotlin/problems/p3727)                                       | 16ms (100.00%)   | 80.46MB (58.33%)   |
 | 3731 | [Find Missing Elements](src/main/kotlin/problems/p3731)                                                    | 1ms (100.00%)    | 45.80MB (100.00%)  |
+| 3732 | [Maximum Product of Three Elements After One Replacement](src/main/kotlin/problems/p3732)                  | 4ms (100.00%)    | 103.08MB (100.00%) |
 | 3734 | [Lexicographically Smallest Palindromic Permutation Greater Than Target](src/main/kotlin/problems/p3734)   | 2ms (100.00%)    | 45.47MB (96.90%)   |
 | 3736 | [Minimum Moves to Equal Array Elements III](src/main/kotlin/problems/p3736)                                | 2ms (90.91%)     | 49.13MB (27.27%)   |
 | 3737 | [Count Subarrays With Majority Element I](src/main/kotlin/problems/p3737)                                  | 25ms (68.20%)    | 50.46MB (30.65%)   |

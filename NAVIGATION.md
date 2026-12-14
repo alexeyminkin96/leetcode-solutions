@@ -1,4 +1,4 @@
-# Solved problems: 459
+# Solved problems: 460
 
 | №    | Problem                                                                                                    | Best runtime     | Best memory        |
 |------|------------------------------------------------------------------------------------------------------------|------------------|--------------------|
@@ -216,6 +216,7 @@
 | 2076 | [Process Restricted Friend Requests](src/main/kotlin/problems/p2076)                                       | 29ms (100.00%)   | 94.55MB (16.67%)   |
 | 2078 | [Two Furthest Houses With Different Colors](src/main/kotlin/problems/p2078)                                | 0ms (100.00%)    | 41.34MB (81.25%)   |
 | 2086 | [Minimum Number of Food Buckets to Feed the Hamsters](src/main/kotlin/problems/p2086)                      | 5ms (100.00%)    | 50.32MB (75.00%)   |
+| 2088 | [Count Fertile Pyramids in a Land](src/main/kotlin/problems/p2088)                                         | 13ms (100.00%)   | 74.32MB (100.00%)  |
 | 2089 | [Find Target Indices After Sorting Array](src/main/kotlin/problems/p2089)                                  | 0ms (100.00%)    | 49.00MB (25.00%)   |
 | 2091 | [Removing Minimum and Maximum From Array](src/main/kotlin/problems/p2091)                                  | 2ms (100.00%)    | 63.35MB (83.33%)   |
 | 2092 | [Find All People With Secret](src/main/kotlin/problems/p2092)                                              | 97ms (100.00%)   | 105.20MB (100.00%) |

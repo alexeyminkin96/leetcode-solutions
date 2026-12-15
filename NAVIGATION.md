@@ -1,4 +1,4 @@
-# Solved problems: 460
+# Solved problems: 461
 
 | №    | Problem                                                                                                    | Best runtime     | Best memory        |
 |------|------------------------------------------------------------------------------------------------------------|------------------|--------------------|
@@ -206,6 +206,7 @@
 | 1979 | [Find Greatest Common Divisor of Array](src/main/kotlin/problems/p1979)                                    | 0ms (100.00%)    | 43.86MB (52.38%)   |
 | 1980 | [Find Unique Binary String](src/main/kotlin/problems/p1980)                                                | 0ms (100.00%)    | 41.40MB (100.00%)  |
 | 1984 | [Minimum Difference Between Highest and Lowest of K Scores](src/main/kotlin/problems/p1984)                | 6ms (100.00%)    | 47.12MB (96.77%)   |
+| 1992 | [Find All Groups of Farmland](src/main/kotlin/problems/p1992)                                              | 5ms (100.00%)    | 96.46MB (100.00%)  |
 | 2011 | [Final Value of Variable After Performing Operations](src/main/kotlin/problems/p2011)                      | 0ms (100.00%)    | 44.01MB (37.04%)   |
 | 2029 | [Stone Game IX](src/main/kotlin/problems/p2029)                                                            | 3ms (100.00%)    | 64.40MB (50.00%)   |
 | 2033 | [Minimum Operations to Make a Uni-Value Grid](src/main/kotlin/problems/p2033)                              | 5ms (100.00%)    | 81.47MB (50.00%)   |

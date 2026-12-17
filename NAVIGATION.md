@@ -1,4 +1,4 @@
-# Solved problems: 462
+# Solved problems: 463
 
 | №    | Problem                                                                                                    | Best runtime     | Best memory        |
 |------|------------------------------------------------------------------------------------------------------------|------------------|--------------------|
@@ -434,6 +434,7 @@
 | 3867 | [Sum of GCD of Formed Pairs](src/main/kotlin/problems/p3867)                                               | 57ms (100.00%)   | 76.54MB (100.00%)  |
 | 3870 | [Count Commas in Range](src/main/kotlin/problems/p3870)                                                    | 0ms (100.00%)    | 40.70MB (66.67%)   |
 | 3871 | [Count Commas in Range II](src/main/kotlin/problems/p3871)                                                 | 0ms (100.00%)    | 41.08MB (66.67%)   |
+| 3872 | [Longest Arithmetic Sequence After Changing At Most One Element](src/main/kotlin/problems/p3872)           | 19ms (100.00%)   | 169.58MB (100.00%) |
 | 3875 | [Construct Uniform Parity Array I](src/main/kotlin/problems/p3875)                                         | 1ms (100.00%)    | 43.93MB (100.00%)  |
 | 3876 | [Construct Uniform Parity Array II](src/main/kotlin/problems/p3876)                                        | 4ms (100.00%)    | 71.98MB (100.00%)  |
 | 3882 | [Minimum XOR Path in a Grid](src/main/kotlin/problems/p3882)                                               | 49ms (100.00%)   | 72.58MB (33.33%)   |

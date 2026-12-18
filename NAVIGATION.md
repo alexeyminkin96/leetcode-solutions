@@ -1,4 +1,4 @@
-# Solved problems: 463
+# Solved problems: 464
 
 | №    | Problem                                                                                                    | Best runtime     | Best memory        |
 |------|------------------------------------------------------------------------------------------------------------|------------------|--------------------|
@@ -341,6 +341,7 @@
 | 3488 | [Closest Equal Element Queries](src/main/kotlin/problems/p3488)                                            | 55ms (100.00%)   | 93.58MB (100.00%)  |
 | 3498 | [Reverse Degree of a String](src/main/kotlin/problems/p3498)                                               | 1ms (100.00%)    | 42.43MB (75.00%)   |
 | 3499 | [Maximize Active Section with Trade I](src/main/kotlin/problems/p3499)                                     | 32ms (100.00%)   | 50.46MB (21.89%)   |
+| 3500 | [Minimum Cost to Divide Array Into Subarrays](src/main/kotlin/problems/p3500)                              | 16ms (100.00%)   | 51.74MB (100.00%)  |
 | 3501 | [Maximize Active Section with Trade II](src/main/kotlin/problems/p3501)                                    | 141ms (86.89%)   | 132.29MB (44.26%)  |
 | 3505 | [Minimum Operations to Make Elements Within K Subarrays Equal](src/main/kotlin/problems/p3505)             | 505ms (50.00%)   | 243.26MB (50.00%)  |
 | 3507 | [Minimum Pair Removal to Sort Array I](src/main/kotlin/problems/p3507)                                     | 2ms (100.00%)    | 43.67MB (85.71%)   |

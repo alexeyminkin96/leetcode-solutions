@@ -1,4 +1,4 @@
-# Solved problems: 464
+# Solved problems: 465
 
 | №    | Problem                                                                                                    | Best runtime     | Best memory        |
 |------|------------------------------------------------------------------------------------------------------------|------------------|--------------------|
@@ -201,6 +201,7 @@
 | 1925 | [Count Square Sum Triples](src/main/kotlin/problems/p1925)                                                 | 0ms (100.00%)    | 40.40MB (100.00%)  |
 | 1927 | [Sum Game](src/main/kotlin/problems/p1927)                                                                 | 6ms (100.00%)    | 45.36MB (100.00%)  |
 | 1930 | [Unique Length-3 Palindromic Subsequences](src/main/kotlin/problems/p1930)                                 | 6ms (100.00%)    | 45.67MB (100.00%)  |
+| 1961 | [Check If String Is a Prefix of Array](src/main/kotlin/problems/p1961)                                     | 1ms (100.00%)    | 46.02MB (66.67%)   |
 | 1967 | [Number of Strings That Appear as Substrings in Word](src/main/kotlin/problems/p1967)                      | 7ms (100.00%)    | 43.76MB (33.33%)   |
 | 1975 | [Maximum Matrix Sum](src/main/kotlin/problems/p1975)                                                       | 4ms (100.00%)    | 62.90MB (66.67%)   |
 | 1979 | [Find Greatest Common Divisor of Array](src/main/kotlin/problems/p1979)                                    | 0ms (100.00%)    | 43.86MB (52.38%)   |

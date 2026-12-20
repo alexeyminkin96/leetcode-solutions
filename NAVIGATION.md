@@ -1,4 +1,4 @@
-# Solved problems: 465
+# Solved problems: 466
 
 | №    | Problem                                                                                                    | Best runtime     | Best memory        |
 |------|------------------------------------------------------------------------------------------------------------|------------------|--------------------|
@@ -224,6 +224,7 @@
 | 2092 | [Find All People With Secret](src/main/kotlin/problems/p2092)                                              | 97ms (100.00%)   | 105.20MB (100.00%) |
 | 2095 | [Delete the Middle Node of a Linked List](src/main/kotlin/problems/p2095)                                  | 5ms (43.46%)     | 67.35MB (87.14%)   |
 | 2097 | [Valid Arrangement of Pairs](src/main/kotlin/problems/p2097)                                               | 137ms (100.00%)  | 230.42MB (42.86%)  |
+| 2104 | [Sum of Subarray Ranges](src/main/kotlin/problems/p2104)                                                   | 4ms (100.00%)    | 50.98MB (87.50%)   |
 | 2110 | [Number of Smooth Descent Periods of a Stock](src/main/kotlin/problems/p2110)                              | 3ms (100.00%)    | 62.11MB (100.00%)  |
 | 2124 | [Check if All A's Appears Before All B's](src/main/kotlin/problems/p2124)                                  | 0ms (100.00%)    | 45.48MB (20.00%)   |
 | 2126 | [Destroying Asteroids](src/main/kotlin/problems/p2126)                                                     | 34ms (100.00%)   | 62.36MB (100.00%)  |

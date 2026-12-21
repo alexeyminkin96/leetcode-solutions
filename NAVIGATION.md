@@ -1,4 +1,4 @@
-# Solved problems: 466
+# Solved problems: 467
 
 | №    | Problem                                                                                                    | Best runtime     | Best memory        |
 |------|------------------------------------------------------------------------------------------------------------|------------------|--------------------|
@@ -213,6 +213,7 @@
 | 2033 | [Minimum Operations to Make a Uni-Value Grid](src/main/kotlin/problems/p2033)                              | 5ms (100.00%)    | 81.47MB (50.00%)   |
 | 2054 | [Two Best Non-Overlapping Events](src/main/kotlin/problems/p2054)                                          | 66ms (100.00%)   | 125.24MB (50.00%)  |
 | 2058 | [Find the Minimum and Maximum Number of Nodes Between Critical Points](src/main/kotlin/problems/p2058)     | 6ms (100.00%)    | 70.72MB (66.67%)   |
+| 2060 | [Check if an Original String Exists Given Two Encoded Strings](src/main/kotlin/problems/p2060)             | 25ms (100.00%)   | 50.92MB (100.00%)  |
 | 2069 | [Walking Robot Simulation II](src/main/kotlin/problems/p2069)                                              | 118ms (100.00%)  | 78.62MB (100.00%)  |
 | 2075 | [Decode the Slanted Ciphertext](src/main/kotlin/problems/p2075)                                            | 8ms (100.00%)    | 59.72MB (11.11%)   |
 | 2076 | [Process Restricted Friend Requests](src/main/kotlin/problems/p2076)                                       | 29ms (100.00%)   | 94.55MB (16.67%)   |

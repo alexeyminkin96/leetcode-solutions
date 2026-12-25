@@ -1,4 +1,4 @@
-# Solved problems: 470
+# Solved problems: 471
 
 | №    | Problem                                                                                                    | Best runtime     | Best memory        |
 |------|------------------------------------------------------------------------------------------------------------|------------------|--------------------|
@@ -70,6 +70,7 @@
 | 0486 | [Predict the Winner](src/main/kotlin/problems/p0486)                                                       | 0ms (100.00%)    | 40.22MB (100.00%)  |
 | 0628 | [Maximum Product of Three Numbers](src/main/kotlin/problems/p0628)                                         | 1ms (100.00%)    | 50.89MB (55.17%)   |
 | 0657 | [Robot Return to Origin](src/main/kotlin/problems/p0657)                                                   | 4ms (100.00%)    | 44.08MB (100.00%)  |
+| 0672 | [Bulb Switcher II](src/main/kotlin/problems/p0672)                                                         | 0ms (100.00%)    | 44.84MB (100.00%)  |
 | 0678 | [Valid Parenthesis String](src/main/kotlin/problems/p0678)                                                 | 0ms (100.00%)    | 39.99MB (98.17%)   |
 | 0693 | [Binary Number with Alternating Bits](src/main/kotlin/problems/p0693)                                      | 0ms (100.00%)    | 39.90MB (81.25%)   |
 | 0696 | [Count Binary Substrings](src/main/kotlin/problems/p0696)                                                  | 7ms (100.00%)    | 45.87MB (100.00%)  |

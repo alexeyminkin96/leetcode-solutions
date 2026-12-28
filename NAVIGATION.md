@@ -1,4 +1,4 @@
-# Solved problems: 472
+# Solved problems: 473
 
 | №    | Problem                                                                                                    | Best runtime     | Best memory        |
 |------|------------------------------------------------------------------------------------------------------------|------------------|--------------------|
@@ -464,6 +464,7 @@
 | 3946 | [Maximum Number of Items From Sale I](src/main/kotlin/problems/p3946)                                      | 22ms (100.00%)   | 53.36MB (66.67%)   |
 | 3947 | [Maximum Number of Items From Sale II](src/main/kotlin/problems/p3947)                                     | 44ms (100.00%)   | 294.75MB (-%)      |
 | 3963 | [Create Grid With Exactly One Path](src/main/kotlin/problems/p3963)                                        | 2ms (100.00%)    | 49.00MB (22.22%)   |
+| 3964 | [Minimum Lights to Illuminate a Road](src/main/kotlin/problems/p3964)                                      | 12ms (100.00%)   | 216.09MB (100.00%) |
 | 3970 | [Shortest Path With At Most K Consecutive Identical Characters](src/main/kotlin/problems/p3970)            | 33ms (100.00%)   | 260.33MB (-%)      |
 | 3983 | [Subsequence After One Replacement](src/main/kotlin/problems/p3983)                                        | 11ms (100.00%)   | 52.38MB (100.00%)  |
 | 4020 | [Elevator Requests I](src/main/kotlin/problems/p4020)                                                      | 1ms (100.00%)    | 43.08MB (100.00%)  |

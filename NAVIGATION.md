@@ -1,4 +1,4 @@
-# Solved problems: 474
+# Solved problems: 475
 
 | №    | Problem                                                                                                    | Best runtime     | Best memory        |
 |------|------------------------------------------------------------------------------------------------------------|------------------|--------------------|
@@ -213,6 +213,7 @@
 | 2011 | [Final Value of Variable After Performing Operations](src/main/kotlin/problems/p2011)                      | 0ms (100.00%)    | 44.01MB (37.04%)   |
 | 2029 | [Stone Game IX](src/main/kotlin/problems/p2029)                                                            | 3ms (100.00%)    | 64.40MB (50.00%)   |
 | 2033 | [Minimum Operations to Make a Uni-Value Grid](src/main/kotlin/problems/p2033)                              | 5ms (100.00%)    | 81.47MB (50.00%)   |
+| 2053 | [Kth Distinct String in an Array](src/main/kotlin/problems/p2053)                                          | 5ms (100.00%)    | 49.23MB (33.33%)   |
 | 2054 | [Two Best Non-Overlapping Events](src/main/kotlin/problems/p2054)                                          | 66ms (100.00%)   | 125.24MB (50.00%)  |
 | 2058 | [Find the Minimum and Maximum Number of Nodes Between Critical Points](src/main/kotlin/problems/p2058)     | 6ms (100.00%)    | 70.72MB (66.67%)   |
 | 2060 | [Check if an Original String Exists Given Two Encoded Strings](src/main/kotlin/problems/p2060)             | 25ms (100.00%)   | 50.92MB (100.00%)  |

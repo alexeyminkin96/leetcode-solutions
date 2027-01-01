@@ -1,4 +1,4 @@
-# Solved problems: 476
+# Solved problems: 477
 
 | №    | Problem                                                                                                    | Best runtime     | Best memory        |
 |------|------------------------------------------------------------------------------------------------------------|------------------|--------------------|
@@ -61,6 +61,7 @@
 | 0154 | [Find Minimum in Rotated Sorted Array II](src/main/kotlin/problems/p0154)                                  | 0ms (100.00%)    | 42.62MB (97.77%)   |
 | 0167 | [Two Sum II - Input Array Is Sorted](src/main/kotlin/problems/p0167)                                       | 2ms (95.87%)     | 50.60MB (62.26%)   |
 | 0190 | [Reverse Bits](src/main/kotlin/problems/p0190)                                                             | 85ms (87.50%)    | 39.73MB (69.74%)   |
+| 0278 | [First Bad Version](src/main/kotlin/problems/p0278)                                                        | 193ms (62.07%)   | 44.05MB (43.68%)   |
 | 0301 | [Remove Invalid Parentheses](src/main/kotlin/problems/p0301)                                               | 7ms (100.00%)    | 43.29MB (100.00%)  |
 | 0319 | [Bulb Switcher](src/main/kotlin/problems/p0319)                                                            | 0ms (100.00%)    | 45.04MB (25.00%)   |
 | 0396 | [Rotate Function](src/main/kotlin/problems/p0396)                                                          | 4ms (100.00%)    | 61.07MB (100.00%)  |
